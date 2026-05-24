@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>みんなの保健室｜研究説明サイト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="label">Research Information Site</p>
+      <h1>常時接続型AI媒介<br>心理教育プログラム</h1>
+      <p class="subtitle">
+        LINEとAIを活用した、子どものためのストレス教育・相談支援研究
+      </p>
+      <div class="hero-card">
+        <p>
+          この研究は、小中学生が日常的にストレスについて学びながら、
+          必要なときにはLINE上でAIに気軽に相談できる仕組みをつくり、
+          その有効性を探索的に検討するものです。
+        </p>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="AI相談チャットのイメージ">
+      <div class="phone-frame">
+        <div class="phone-header">
+          <span class="status-dot"></span>
+          <strong>みんなの保健室</strong>
+        </div>
+        <div class="chat-area">
+          <div class="chat-bubble bot">今日はどんな気持ち？</div>
+          <div class="chat-bubble user">ちょっと疲れたかも</div>
+          <div class="chat-bubble bot">
+            話してくれてありがとう。まず一緒に気持ちを整理してみよう。
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<button class="menu-button" id="menuButton" aria-label="メニューを開く" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<nav class="side-nav" id="sideNav" aria-label="ページ内メニュー">
+  <a href="#overview">研究の概要</a>
+  <a href="#background">背景と課題</a>
+  <a href="#system">使用するツール</a>
+  <a href="#design">実験内容</a>
+  <a href="#safety">安全への配慮</a>
+  <a href="#ethics">研究倫理</a>
+  <a href="#meaning">研究の意義</a>
+  <a href="#contact">問い合わせ</a>
+</nav>
+
+<main>
+
+<section class="section" id="overview">
+  <div class="section-title blue">
+    <span>01</span>
+    <h2>研究の概要</h2>
+  </div>
+  <div class="card">
+    <p>
+      本研究では、「みんなの保健室」というLINE公式アカウントを作成し、
+      小中学生がストレスについて学びながら、必要なときにAIと対話できる仕組みについて検討します。
+    </p>
+    <p>
+      目的は、AI相談チャットを作ることそのものではなく、
+      <strong>心理教育と相談支援を組み合わせた仕組みが、子どものストレス理解や気持ちの整理にどのような影響を与えるか</strong>
+      を確認することです。
+    </p>
+  </div>
+</section>
+
+<section class="section" id="background">
+  <div class="section-title green">
+    <span>02</span>
+    <h2>研究の背景と課題</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>子どもたちのストレス</h3>
+      <p>
+        小中学生は、学校生活、友人関係、家庭、受験、将来への不安など、
+        さまざまなストレスを抱えることがあります。
+      </p>
+    </div>
+    <div class="card">
+      <h3>相談しにくさ</h3>
+      <p>
+        「こんなことで相談していいのかな」「親や先生に言いにくい」
+        という気持ちから、支援制度があっても利用につながらない場合があります。
+      </p>
+    </div>
+    <div class="card">
+      <h3>既存サービスの課題</h3>
+      <p>
+        相談窓口は大切な支援ですが、子どもにとっては少し距離が遠く、
+        “本当に深刻なときに使うもの”と感じられる可能性があります。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="system">
+  <div class="section-title pink">
+    <span>03</span>
+    <h2>使用するツール</h2>
+  </div>
+
+  <div class="card feature-card">
+    <h3>LINE公式アカウント「みんなの保健室」</h3>
+    <p>
+      「みんなの保健室」は、学校の保健室のように、
+      否定せず、追い詰めず、まず気持ちを受け止めることを大切にしたAI相談チャットです。
+    </p>
+    <ul class="soft-list">
+      <li>ストレスに関する情報発信</li>
+      <li>AIとの自由なメッセージ相談</li>
+      <li>カテゴリボタンによる話しかけやすさ</li>
+      <li>スマートフォンから利用しやすいLINE上で実施</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>AIの対話構造</h3>
+    <div class="steps">
+      <div>
+        <b>第1段階</b>
+        <p>共感的受容：まず気持ちを受け止めます。</p>
+      </div>
+      <div>
+        <b>第2段階</b>
+        <p>助言提示：必要に応じて小さな対処法を提案します。</p>
+      </div>
+      <div>
+        <b>第3段階</b>
+        <p>終結：相談内容を整理し、安全に会話を終えます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="design">
+  <div class="section-title orange">
+    <span>04</span>
+    <h2>具体的な実験内容</h2>
+  </div>
+
+  <div class="card">
+    <p>
+      参加者は、研究内容に応じて3つのグループに分かれます。
+      それぞれのグループで、情報発信やAI相談の有無による違いを確認します。
+    </p>
+  </div>
+
+  <div class="group-grid">
+    <div class="group-card">
+      <h3>Aグループ</h3>
+      <p>AI相談＋ストレス教育の情報発信を利用します。</p>
+    </div>
+    <div class="group-card">
+      <h3>Bグループ</h3>
+      <p>ストレス教育の情報発信のみを受け取ります。</p>
+    </div>
+    <div class="group-card">
+      <h3>Cグループ</h3>
+      <p>Googleフォームによる定期チェックのみを行います。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>調査内容</h3>
+    <p>
+      実験の前後には、ストレス反応や知覚されたストレスを確認する質問に回答してもらいます。
+      また、期間中は週1回程度、現在のストレス状態や気持ちの変化について簡単なフォームに回答してもらいます。
+    </p>
+  </div>
+</section>
+
+<section class="section" id="safety">
+  <div class="section-title purple">
+    <span>05</span>
+    <h2>安全性と個人情報への配慮</h2>
+  </div>
+
+  <div class="card important">
+    <p>
+      研究への参加は自由です。参加しない場合や、途中でやめた場合でも、
+      塾での学習や成績に不利益が生じることはありません。
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>個人情報の管理</h3>
+      <p>
+        回答内容やLINEでのやり取りは、個人が特定されない形で管理します。
+        研究結果を発表する場合も、名前が外に出ることはありません。
+      </p>
+    </div>
+    <div class="card">
+      <h3>AIの限界</h3>
+      <p>
+        AIは医師や心理支援の専門家ではありません。
+        診断や治療の代わりではなく、気持ちの整理を補助するものとして使用します。
+      </p>
+    </div>
+    <div class="card">
+      <h3>利用時間への配慮</h3>
+      <p>
+        深夜から明け方にAIと長時間会話し続けることを防ぐため、
+        AM3時〜5時は利用を停止する設計としています。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ethics">
+  <div class="section-title green">
+    <span>06</span>
+    <h2>研究倫理について</h2>
+  </div>
+
+  <div class="card">
+    <p>
+      本研究では、参加者と保護者に研究内容を説明し、同意を得たうえで実施します。
+      参加後であっても、本人または保護者の希望により、いつでも参加を取りやめることができます。
+    </p>
+    <ul class="soft-list">
+      <li>取得する情報は、質問紙回答・週1回のフォーム回答・AI相談の利用状況などです。</li>
+      <li>LINEでの相談内容は、個人が特定されない形で研究目的に限って扱います。</li>
+      <li>自傷他害のおそれがある内容や緊急性が高い内容については、保護者・研究担当者・専門機関への相談を促す設計とします。</li>
+      <li>研究終了後、結果は個人が特定されない形で整理・分析します。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="meaning">
+  <div class="section-title blue">
+    <span>07</span>
+    <h2>この研究でわかること</h2>
+  </div>
+
+  <div class="card">
+    <p>
+      この研究では、ストレス教育の情報発信やAIとの対話が、
+      子どもたちのストレス理解、気持ちの整理、相談しやすさにどのような影響を与えるかを確認します。
+    </p>
+    <ul class="soft-list">
+      <li>ストレスへの理解が深まるか</li>
+      <li>自分の気持ちに気づきやすくなるか</li>
+      <li>相談することへの抵抗が下がるか</li>
+      <li>情報発信のみの場合とAI相談ありの場合で違いがあるか</li>
+      <li>学校外支援としてLINEとAIを活用できる可能性があるか</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-title yellow">
+    <span>08</span>
+    <h2>問い合わせ先</h2>
+  </div>
+  <div class="card">
+    <p>研究内容について不明な点がある場合は、下記までご連絡ください。</p>
+    <p>
+      <strong>研究責任者：</strong>静岡大学大学院 人文社会科学研究科 教授　江口晶克<br>
+      <strong>研究実施者：</strong>静岡大学 グローバル共創科学部 4年　辻 桃佳<br>
+      <strong>e-mail：</strong>eguchi.masakatsu@shizuoka.ac.jp<br>
+      <strong>電話番号：</strong>054-238-4946
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© みんなの保健室｜常時接続型AI媒介心理教育プログラム</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
